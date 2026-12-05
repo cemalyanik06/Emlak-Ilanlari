@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İlan Ver | EmlakBul</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">Emlak<span>Bul</span></a>
+      <nav><a href="index.html">İlanlar</a><a class="active" href="add-listing.html">İlan Ver</a><a href="compare.html">Özellik Karşılaştırma</a></nav>
+    </div>
+  </header>
+  <main class="container narrow page-content">
+    <div class="page-title">
+      <p class="eyebrow">YENİ İLAN</p>
+      <h1>İlan Verme Formu</h1>
+      <p>Gayrimenkulünüzün bilgilerini girerek yeni ilan oluşturabilirsiniz.</p>
+    </div>
+    <form id="listingForm" class="form-card">
+      <div class="form-grid">
+        <label>İlan başlığı *
+          <input type="text" id="title" required minlength="5" placeholder="Örn. Merkezi konumda 3+1 daire">
+        </label>
+        <label>İlan türü *
+          <select id="type" required><option value="">Seçiniz</option><option>Satılık</option><option>Kiralık</option></select>
+        </label>
+        <label>Fiyat (TL) *
+          <input type="number" id="price" required min="1" placeholder="Örn. 2500000">
+        </label>
+        <label>Şehir *
+          <select id="city" required>
+            <option value="">Seçiniz</option><option>Adana</option><option>Ankara</option><option>İstanbul</option><option>İzmir</option><option>Diğer</option>
+          </select>
+        </label>
+        <label>İlçe *
+          <input type="text" id="district" required placeholder="Örn. Çankaya">
+        </label>
+        <label>Oda sayısı *
+          <select id="rooms" required><option value="">Seçiniz</option><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1</option></select>
+        </label>
+        <label>Metrekare (m²) *
+          <input type="number" id="area" required min="1" placeholder="Örn. 120">
+        </label>
+        <label>Bina yaşı
+          <input type="number" id="age" min="0" placeholder="Örn. 5">
+        </label>
+        <label class="full">E-posta *
+          <input type="email" id="email" required placeholder="ornek@mail.com">
+        </label>
+        <label class="full">Açıklama *
+          <textarea id="description" rows="4" required minlength="15" placeholder="İlan hakkında bilgi yazınız..."></textarea>
+        </label>
+      </div>
+      <button class="button" type="submit">İlanı Kaydet</button>
+      <p id="formMessage" class="form-message" aria-live="polite"></p>
+      <p class="form-help">* işaretli alanların doldurulması zorunludur.</p>
+    </form>
+  </main>
+  <footer><div class="container">© 2026 EmlakBul - Öğrenci Web Projesi</div></footer>
+</body>
+</html>

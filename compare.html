@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Özellik Karşılaştırma | EmlakBul</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/compare.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">Emlak<span>Bul</span></a>
+      <nav><a href="index.html">İlanlar</a><a href="add-listing.html">İlan Ver</a><a class="active" href="compare.html">Özellik Karşılaştırma</a></nav>
+    </div>
+  </header>
+  <main class="container page-content">
+    <div class="page-title">
+      <p class="eyebrow">KARAR VERMEK ARTIK KOLAY</p>
+      <h1>Özellik Karşılaştırma</h1>
+      <p>Detay sayfasından karşılaştırmaya eklediğiniz ilanları yan yana inceleyebilirsiniz.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="comparison-table">
+        <thead><tr><th>Özellik</th><th id="heading0">İlan 1</th><th id="heading1">İlan 2</th><th id="heading2">İlan 3</th></tr></thead>
+        <tbody id="comparisonBody"></tbody>
+      </table>
+    </div>
+    <div class="table-actions">
+      <button id="clearCompare" class="button button-light" type="button">Karşılaştırmayı Temizle</button>
+      <a class="button" href="index.html">İlanlara Dön</a>
+    </div>
+    <p id="compareMessage" class="empty-message"></p>
+  </main>
+  <footer><div class="container">© 2026 EmlakBul - Öğrenci Web Projesi</div></footer>
+</body>
+</html>
